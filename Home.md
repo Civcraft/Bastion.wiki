@@ -81,3 +81,4 @@ TODO
 |When a Bastion block is clicked remove the bastion field while maintaing the reinforcement|/bsd |
 |Changes all bastion modes to normal                                                       |/bso |
 |Any reinforced target sponge block will become a Bastion Block                            |/bsb |
+|When entering this mode, allows you to reinforce a sponge block without turning it into a bastion|/bsf|
