@@ -24,8 +24,10 @@ Using Bastion requires familiarity with Citadel, specifically [group reinforceme
 
 ## Creating Bastion Fields
 
-1. Bastion blocks are represented by sponge blocks in game. The act of reinforcing the sponge turns it into a bastion block. Using `/ctf` when placing the sponge or using `/ctr` to reinforce the sponge will turn it into a bastion. Optionally, you can reinforce sponges without turning them into bastions by using `/bsf` and then reinforcing the Bastion. If you were to change your mind, using `/bsb` will turn it into a bastion.
+1. Bastion blocks are represented by sponge blocks in game. The act of reinforcing the sponge turns it into a bastion block. Using `/ctf` when placing the sponge or using `/ctr` to reinforce the sponge will turn it into a bastion. 
 1. New bastion fields undergo a maturing process. During this process they function, but are more vulnerable to block placements. So they take more damage. The maturing process takes **24 hours**. For more information on maturity see [Warm-up Time and Maturity](#warm-up-time-and-maturity).
+
+> **Note:** If you wish to use sponges for decoration and reinforce them, but not turn them into bastions then use `/bsf` will allow you to reinforce the sponge without it turning into a bastion. If you were to change your mind, using `/bsb` will turn it into a bastion.
 
 # Creating Sponges with Factorymod
 
