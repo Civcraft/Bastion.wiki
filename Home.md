@@ -14,7 +14,7 @@
 
 Bastion is a mod that allows the creating a special type of block that prevents those not part of the [Citadel Group](https://github.com/Civcraft/Citadel/wiki#group-reinforcement) placing blocks within the 10 block circle above the bastion block and up to sky limit from placing blocks within the field. Bastions are sponge blocks in-game and are very expensive to manufacture. It is highly recommended to purchase blocks since the initial required investment for making Bastions is very high. Sponge blocks are made with [Factorymod](https://github.com/Civcraft/FactoryMod/wiki).
 
-Bastion prevents activating TNT, placing blocks, placing water, uses pistons to push blocks, and using dispensers to dispenser water and lava into the field. Bastion stops the flow of water and lava from getting into the field.
+Bastion placing blocks, placing water, uses pistons to push blocks (unless the piston is already inside a field with a owner who could place inside the field), and using dispensers to dispenser water, lava, TNT, and flint and steal into the field (unless the dispenser inside a field with a owner who could place inside the field). Bastion stops the flow of water and lava from getting into the field (unless the water or lava is already inside a field with a owner who could place inside the field).
 
 > **Note:** Bastion disables ender pearl teleportation for those within the field that are not part of the group the bastion block is reinforced to.
 
@@ -57,7 +57,7 @@ A bastion block takes **24 hours** to mature. While it is maturing, the block ta
 
 Bastion blocks that are still maturing are significantly more vulnerable because they take even more damage from a block placement. Mature bastions are limited in the amount of damage they can take. Finally, whenever a bastion block is damaged, it's total reinforcements are reduced.
 
-There are two ways to attack a bastion. The most damaging is by breaking the block until its reinforcements run out. The second is to place blocks anywhere within the bastion field. Each placement reduces the reinforcements of the bastion block, which will, eventually, break the block.
+There are two ways to attack a bastion. The most damaging is by breaking the block until its reinforcements run out. The second is to place blocks anywhere within the bastion field or attempt to pearl through the bastion field. Each placement or pearl throw reduces the reinforcements of the bastion block, which will, eventually, break the block.
 
 ### Maturing Bastion Blocks
 
@@ -69,9 +69,9 @@ Damage to maturing bastion blocks can be calculated as followed:
 >
 >finalScaleFactor = 0.2
 >
->warmUpTime = 86400000 seconds
+>warmUpTime = 86400000 milliseconds or 86400 seconds or 24 hours (units must be consistent)
 
-Replace t with the amount of time remaining for maturity.
+Replace t with the amount of time since the block was placed in whatever unit is being used
 
 ### Mature Bastion Blocks
 
@@ -80,13 +80,15 @@ TODO
 # Placements that Bastion does not Affect
 
 * Bonemeal
+* Possibly some types of structure growth such as the ignition of a nether portal.
 
 # List of Commands
 
 |Name                                                                                      |Usage|
 |------------------------------------------------------------------------------------------|-----|
-|Clicking a block inside a Bastion field tells you if you have access or maturity time     |/bsi |
-|When a Bastion block is clicked remove the bastion field while maintaing the reinforcement|/bsd |
-|Changes all bastion modes to normal                                                       |/bso |
-|Any reinforced target sponge block will become a Bastion Block                            |/bsb |
-|When entering this mode, allows you to reinforce a sponge block without turning it into a bastion|/bsf|
+|Clicking a block inside a Bastion field tells you if you have access and clicking the bastion itself gives you some idea of it's maturity                                                                        |/bsi |
+|When a Bastion block is clicked remove the bastion field while maintaining the reinforcement|/bsd |
+|Changes all bastion modes to normal                                                         |/bso |
+|Any reinforced target sponge block will become a Bastion Block                              |/bsb |
+|Allows you to reinforce a sponge block without turning it into a bastion|/bsf|
+|Clicking on bastion where the Citadel reinforcement could be removed by you turns the sponge into a normal non-bastion reinforced sponge                                                                     |/bsd|
