@@ -62,9 +62,15 @@ There are two ways to attack a bastion. The most damaging is by breaking the blo
 
 Damage to maturing bastion blocks can be calculated as followed:
 
-> TODO: UPDATE FORMULA
+>(finalScaleFactor - startScaleFactor)*t/warmUpTime+startScaleFactor)
+>
+>startScaleFactor = 100
+>
+>finalScaleFactor = 0.2
+>
+>warmUpTime = 86400000 seconds
 
-TODO: Add average remaining reinforcements for "reinforced excellently, decently, well, and poor" per reinforcement material)
+Replace t with the amount of time remaining for maturity.
 
 ### Mature Bastion Blocks
 
