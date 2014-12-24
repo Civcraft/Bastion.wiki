@@ -11,7 +11,7 @@
 
 # Introduction
 
-Bastion is a mod that allows the creating a special type of block that prevents those not part of the [Citadel Group](https://github.com/drjawa/Introduction-to-Civcraft/wiki/Citadel:-A-Guide-to-Protecting-Your-Legos#group-reinforcement) placing blocks within the 10 block circle above the bastion block and up to sky limit from placing blocks within the field. Bastions are sponge blocks in-game and are very expensive to manufacture. It is highly recommended to purchase blocks since the initial required investment for making Bastions is very high. Sponge blocks are made with [Factorymod](https://github.com/ttk2/FactoryMod/wiki).
+Bastion is a mod that allows the creating a special type of block that prevents those not part of the [Citadel Group](https://github.com/Civcraft/Citadel/wiki#group-reinforcement) placing blocks within the 10 block circle above the bastion block and up to sky limit from placing blocks within the field. Bastions are sponge blocks in-game and are very expensive to manufacture. It is highly recommended to purchase blocks since the initial required investment for making Bastions is very high. Sponge blocks are made with [Factorymod](https://github.com/Civcraft/FactoryMod/wiki).
 
 Bastion prevents activating TNT, placing blocks, placing water, uses pistons to push blocks, and using dispensers to dispenser water and lava into the field. Bastion stops the flow of water and lava from getting into the field.
 
@@ -19,7 +19,7 @@ Bastion prevents activating TNT, placing blocks, placing water, uses pistons to 
 
 # Tutorial
 
-Using Bastion requires familiarity with Citadel, specifically [group reinforcement](https://github.com/drjawa/Introduction-to-Civcraft/wiki/Citadel:-A-Guide-to-Protecting-Your-Legos#group-reinforcement). You can privately reinforce sponges, but it is ill advised as you would not be able to configure who can place blocks within the field radius.
+Using Bastion requires familiarity with Citadel, specifically [group reinforcement](https://github.com/Civcraft/Citadel/wiki#group-reinforcement). You can privately reinforce sponges, but it is ill advised as you would not be able to configure who can place blocks within the field radius.
 
 ## Creating Bastion Fields
 
@@ -29,7 +29,7 @@ Using Bastion requires familiarity with Citadel, specifically [group reinforceme
 
 # Creating Sponges with Factorymod
 
-In order to create a sponge you must be familiar with [factorymod](https://github.com/ttk2/FactoryMod/wiki) or more specifically [how to create and operate a factory](https://github.com/ttk2/FactoryMod/wiki#tutorial).
+In order to create a sponge you must be familiar with [factorymod](https://github.com/Civcraft/FactoryMod/wiki) or more specifically [how to create and operate a factory](https://github.com/Civcraft/FactoryMod/wiki#tutorial).
 
 > **Note:** Bastions are expensive to make so it is highly advised to purchase the bastions from those that already have them. 
 
@@ -61,24 +61,13 @@ There are two ways to attack a bastion. The most damaging is by breaking the blo
 
 Damage to maturing bastion blocks can be calculated as followed:
 
-> `(finalScaleFactor - startScaleFactor)*t/warmUpTime+startScaleFactor)`
->
->startScaleFactor = 100
->
->finalScaleFactor = 0.2
->
->warmUpTime = 86400000 seconds
+> TODO: UPDATE FORMULA
 
-Replace _t_ with the amount of time remaining for maturity. (TODO: Add average remaining reinforcements for "reinforced excellently, decently, well, and poor" per reinforcement material)
+TODO: Add average remaining reinforcements for "reinforced excellently, decently, well, and poor" per reinforcement material)
 
 ### Mature Bastion Blocks
 
-|Material||Time to Break Bastion Field†|
-|--------|------------|---------------------------|
-|Diamond ||5 hours                    |
-
->† This is breaking the bastion block by _placing_ blocks. The bastion block can also be broken normally by breaking the block until its reinforcement is broken..
-
+TODO
 
 # Placements that Bastion does not Affect
 
