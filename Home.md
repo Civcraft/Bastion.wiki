@@ -10,6 +10,7 @@
 * [List of Commands](#list-of-commands)
 
 # Introduction
+<img src="https://i.imgur.com/AhBTuUL.jpg" width="850px" height="650px" />
 
 Bastion is a mod that allows the creating a special type of block that prevents those not part of the [Citadel Group](https://github.com/Civcraft/Citadel/wiki#group-reinforcement) placing blocks within the 10 block circle above the bastion block and up to sky limit from placing blocks within the field. Bastions are sponge blocks in-game and are very expensive to manufacture. It is highly recommended to purchase blocks since the initial required investment for making Bastions is very high. Sponge blocks are made with [Factorymod](https://github.com/Civcraft/FactoryMod/wiki).
 
@@ -45,7 +46,7 @@ The bastion field has a radius of 10 around the bastion starting_above_ the bast
 
 > **Note:** It is recommended to place the bastion on bedrock and protect the bastion block with diamond reinforced obsidian. This will make it so that any attacker will have to place blocks to break the field instead of breaking the bastion block normally.
 
-TODO: Add picture of the bastion field radius.
+<img src="https://i.imgur.com/EFyvYJI.png" width="400px" height="400px" />
 
 # Warm-Up Time and Maturity
 
