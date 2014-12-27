@@ -75,7 +75,11 @@ Replace t with the amount of time since the block was placed in whatever unit is
 
 ### Mature Bastion Blocks
 
-TODO
+|Reinforcement Level| # of Breaks/Placements Required|
+|----|----|
+|Stone|25|
+|Iron|250|
+|Diamond|1800|
 
 # Placements that Bastion does not Affect
 
