@@ -61,7 +61,7 @@ There are two ways to attack a bastion. The most damaging is by breaking the blo
 
 ### Maturing Bastion Blocks
 
-Damage to maturing bastion blocks can be calculated as followed:
+Damage to bastion blocks from a block being placed can be calculated as followed:
 
 >(finalScaleFactor - startScaleFactor)*t/warmUpTime+startScaleFactor)
 >
@@ -71,7 +71,11 @@ Damage to maturing bastion blocks can be calculated as followed:
 >
 >warmUpTime = 86400000 milliseconds or 86400 seconds or 24 hours (units must be consistent)
 
-Replace t with the amount of time since the block was placed in whatever unit is being used
+Replace t with the amount of time since the block was placed in whatever unit is being used. 
+
+To calculate how long a bastion will survive use the formula (reinforcement_amount/damage_per_unit_of_time). Each person may only damage a bastion once every two seconds so to find damage_per_unit_of_time divide the damage value found in the last equation by two
+
+So with the default config and diamond reinforced bastions the time for a single person person to break a diamond reinforced block is 1800/0.1 or 18000. Dividing by 60 gives us the minutes (300) and dividing by 60 again gives the number of hours (5). Every additional player placing blocks will add damage to damage_per_unit_of_time, but conversely additional fields covering an area will add to strength reinforcement_amount.
 
 ### Mature Bastion Blocks
 
